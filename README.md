@@ -1,7 +1,6 @@
 # FootTrack
 
 Footprint Analysis for Tracking TF Occupancy and Kinetics
-
 based on TOBIAS ([https://github.com/loosolab/TOBIAS](https://github.com/loosolab/TOBIAS))
 
 Introduction 
